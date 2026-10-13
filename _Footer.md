@@ -1,0 +1,1 @@
+**KOMPOSE** — Reference documentation v0.2.0 · Local simulation; not deployable in schools without additional integration and validation. · [[Home|Home]] · [[Security-Privacy-and-Fairness|Student Protection]] · [[Roadmap|Planned Work]]
