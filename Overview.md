@@ -1,39 +1,30 @@
-# Overview and Scope
+# Overview — Purpose and Limits
 
-## Why KOMPOSE?
+KOMPOSE offers **tools and design rules for collaborative educational capsules**: scenarios, roles, a fictional diagnostic, supervised casting proposals, mission dependencies, and structured Kristal knowledge. Its repository is an executable local reference; it is not a running school service.
 
-An educational capsule involves much more than handing out characters. It must welcome students, adapt challenges, allocate responsibilities, synchronize discoveries, share trustworthy sources, prevent deadlocks, and support teacher decisions. **KOMPOSE unifies these functions within one orchestration model.**
+## The two key product boundaries
 
-## Purpose
+1. **KOMPOSE is not KOR.** KOR may eventually render a narrative interface. That independence is documented by ADR 0006.
+2. **KOMPOSE is not Orgo.** Orgo alone owns real Tandem Case/Task/Signal workflows, dispatch, operational transitions, authorization, and reconciliation. This is the adopted boundary of ADR 0008. Local `lifecycle` and `coordination` are simulations.
 
-Enable a group to learn through investigation and interaction while providing equitable opportunities to participate. A narrative game such as KOR may render the experience, but KOMPOSE remains independent of the presentation layer.
+## Nine modeled responsibilities
 
-### Actors
+Entry Door, diagnostic design, casting proposals, local coordination models, Kristals, cooperative interactions, adaptation, teacher supervision, and closure. These are functional areas, **not nine deployed services**. See [[Modules]].
 
-| Actor | Responsibility |
+## Actors and authority
+
+| Actor | Responsibility or design intent |
 |---|---|
-| Student | Joins a session, takes a role, completes missions, and consults authorized knowledge |
-| Kristal guardian | Helps others gain access to or understand content; does not own the source |
-| Teacher | Configures, supervises, adjusts, pauses, and closes a session |
-| Editorial reviewer | Verifies provenance, rights, perspectives, wording, and versions |
-| Client application | Renders views, missions, and messages for the authorized recipient |
-| Partner services | Provide school identity, assessments, storage, and content |
+| Teacher | Approves educational choices in an actually authorized future workflow; examples only simulate this |
+| Student | Joins and participates only through future school-authenticated services |
+| Content/editorial reviewer | Approves sources, rights, perspectives, and document versions |
+| Kontexte | Owns mission/role/step source definitions |
+| Orgo | Owns operational Case/Task/Signal execution and permissions |
+| Ekole | Provides the authorized teacher/learning projection |
+| KOR / other UI | May display permitted views; not required by the KOMPOSE package |
 
-## Nine responsibilities
+## What the present code does not provide
 
-Entry Door, diagnostic assessment, role casting, orchestration, Kristals, interactions, adaptation, supervision, and closure. See [[Modules]].
-
-## Outside the v0.2.0 reference engine's scope
-
-**Not included:** a web server, transactional database, SSO, validated adaptive psychometrics, full allocation optimization, unrestricted messaging, historical content-management system, hosting, or compliance tooling. **Ports and contracts** anticipate future implementations.
-
-## Principles
-
-- The teacher remains responsible for sensitive decisions.
-- Knowledge has identifiable sources and a clearly attributed perspective.
-- Rules do not generate historical claims with AI.
-- Roles are opportunities to participate, not permanent labels of ability.
-- Accessibility and alternatives for absence are part of the design.
-- Integrations preserve contracts, permission boundaries, and auditability.
+No school identity service, authenticated teacher console, server, transactional persistence, real operational workflow client, verified WorldRelease, globally optimized roles, compliant educational content, or deployable hosting. Consult [[Project-Status]] and [[Tandem-Orgo-Boundary]] before interpreting older design descriptions.
 
 [[Home|← Home]] · [[Architecture|Architecture →]]

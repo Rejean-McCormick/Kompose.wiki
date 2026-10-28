@@ -1,21 +1,17 @@
-# Nine Functional Modules
+# Nine Functional Responsibilities (Design, Not Deployed Services)
 
-| # | Module | Purpose | Details |
-|---:|---|---|---|
-| 1 | Entry Door | Open sessions, associate an authorized identity, show available roles | [[Entry-Door]] |
-| 2 | Diagnostic | Observe learning dimensions and inform accommodations | [[Diagnostic-and-Role-Casting]] |
-| 3 | Casting | Optional top-third selection, guided assignment, teacher approval | [[Diagnostic-and-Role-Casting]] |
-| 4 | Orchestration | States, shared phases, dependencies, and events | [[Missions-and-Events]] |
-| 5 | Kristals | Sourced knowledge, guardianship, access, and deterministic reading | [[Kristals]] |
-| 6 | Interactions | Collaboration missions, exchange of clues, and mediation | [[Capsule-Journey]] |
-| 7 | Adaptation | Accessible support, challenge levels, paths, and pacing | [[Diagnostic-and-Role-Casting]] |
-| 8 | Supervision | Teacher console, private constraints, revisions, and interventions | [[Teacher-Console]] |
-| 9 | Closure | Reflection, session conclusion, controlled retention and deletion | [[Teacher-Console]] |
+| # | Area | KOMPOSE reference role | Details |
+|---|---|---|---|
+| 1 | Entry Door | Models a time-limited code **plus externally authenticated identity** | [[Entry-Door]] |
+| 2 | Diagnostic | Defines assessment and fairness constraints; no validated adaptive engine | [[Diagnostic-and-Role-Casting]] |
+| 3 | Role casting | Optional first-third policy; teacher-supervised *proposals*, no production solver | [[Diagnostic-and-Role-Casting]] |
+| 4 | **Local coordination simulation** | State models, mission dependencies and fictional prompts; **Orgo runs real Tasks** | [[Missions-and-Events]] |
+| 5 | Kristals | Versioned documentary knowledge, source controls and scripted answers | [[Kristals]] |
+| 6 | Interactions | Fictional cooperative prompts, not a live messaging system | [[Capsule-Journey]] |
+| 7 | Adaptation | Design for accessible alternatives and pacing | [[Security-Privacy-and-Fairness]] |
+| 8 | Supervision | Proposed teacher console, privacy rules, human approval | [[Teacher-Console]] |
+| 9 | Closure | Simulated completion and intended retention safeguards | [[Operations-and-Incidents]] |
 
-This is a **functional breakdown**, not a requirement for nine microservices. One implementation may host several responsibilities, but permission and data ownership boundaries must remain explicit.
+The original module vocabulary is a **functional model**. It does not imply nine microservices, operational IAM, or a second production workflow engine. The current B6 and P1 validators are described in [[Kontexte-B6-Preview]] and [[Ekole-P1-Preview]].
 
-### Beyond initial role allocation
-
-KOMPOSE also coordinates students who progress at different speeds, resumes interrupted capsules, handles mission prerequisites, and proposes replacements for absent guardians. Client interfaces may express these mechanics through screens, notifications, narrative messages, or in-person activities.
-
-[[Home|← Home]] · [[Capsule-Journey|See the journey →]]
+[[Home|← Home]] · [[Architecture|Architecture →]]

@@ -1,31 +1,25 @@
-# Orchestrating Missions, Phases, and Events
+# Missions, Phases, and Events — Local Simulation
 
-KOMPOSE tracks adventure state and evaluates **deterministic conditions** that make missions, access rights, or narrative prompts available. Client interfaces choose the visual presentation and delivery channel.
+KOMPOSE models session states and mission dependencies using **pure local Python functions**. The project originally described this as “orchestration”; in Tandem, **Orgo alone performs operational Task/Case/Signal transitions, dispatch, permission checks, and reconciliation** (ADR 0008).
 
-## Session lifecycle
+## Simulated session lifecycle
 
-`brouillon → pret → inscriptions → diagnostic → attribution → validation → aventure → terminee`, with `suspendue` and `annulee` also supported. These are the **existing domain state identifiers** in the reference code. Transitions depend on teacher authority, expected session version, and preconditions.
+`brouillon → pret → inscriptions → diagnostic → attribution → validation → aventure → terminee`; the reference also models `suspendue` and `annulee`. These identifiers belong to `src/kompose/lifecycle.py`, **not an Orgo state contract**. Inputs such as `diagnostics_reviewed` or `content_ready` are synthetic assertions in tests, not proof of genuine school review.
 
-Demonstration booleans such as “content ready” or “diagnostic reviewed” **are not production evidence**: real evidence must come from authoritative services and be auditable.
+## Phases, dependencies, and guardianship
 
-## Mission dependencies
+`src/kompose/coordination.py` can determine ready missions from a validated, acyclic `depends_on` graph, advance example phases, and suggest a guardian transfer. A transfer is a **proposal** requiring an authorized teacher decision in any future deployment; it does not grant real document access.
 
-A mission may specify `depends_on` prerequisites; for example `MIS-COMPARAISON` follows `MIS-RECHERCHE` and `MIS-DEMANDE`. The graph must be **acyclic**; a mission only opens when its prerequisites are satisfied.
+## Prompts and simulated events
 
-## Synchronized phases
+`src/kompose/events.py` selects prewritten prompts for a recipient and event; it does not publish messages or implement private delivery. Demo data never justify disclosure of confidential teacher/student attributes.
 
-A teacher may move the class through shared milestones (`exploration`, `enquete`, `synthese` in the demo). Advancing must not circumvent security, access restrictions, or accessibility requirements. Any pedagogical override needs an explicit rationale and audit record.
+## B6 mock Orgo receipts
 
-## Narrative prompts
+`src/kompose/mission_replay.py` checks ordering, duplicate IDs, pause/resume conditions, role matching, and fictitious review flags in **mock receipts only**. It does not call Orgo or turn a fixture into real authorization. See [[Kontexte-B6-Preview]].
 
-`PromptDefinition` links an authorized event/condition to a scripted message and allowed audience. For example, after `kristal.acces_accorde`, deliver a prompt to **the relevant requester**, not another student or a broad audience. The triggering private data must never leak.
+## Real orchestration belongs elsewhere
 
-### Target production transport
+A real solution needs Orgo-authenticated tenant/World scope, transactional state and outbox, idempotent delivery, version consistency, verified review and audience access, recovery, and audit. None are delivered by the local KOMPOSE engine. Do not use the session simulator as a parallel scheduler.
 
-Commands should **atomically** persist state, version, event, and audit record. A durable outbox subsequently carries events; consumers deduplicate by stable identifiers. Version conflicts return controlled errors. **v0.2.0 does not implement this infrastructure.**
-
-## Absent guardian
-
-KOMPOSE may recommend a custody transfer but cannot silently confirm it. The teacher approves the transfer or selects an alternative path. The Kristal's editorial version stays unchanged.
-
-[[Home|← Home]] · [[API-and-Contracts|Contracts →]] · [[Teacher-Console|Teacher console →]]
+[[Home|← Home]] · [[Tandem-Orgo-Boundary|Orgo authority]] · [[API-and-Contracts|Contracts →]]

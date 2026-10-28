@@ -1,4 +1,6 @@
-# Capsule Journey
+# Capsule Journey — Proposed Experience, Not a Live School Session
+
+> This is the **future classroom design**, not deployed functionality. Real Tandem tasks and workflow transitions belong exclusively to **Orgo** under ADR 0008; KOMPOSE provides only local state simulations and planning previews.
 
 ## Before admission
 

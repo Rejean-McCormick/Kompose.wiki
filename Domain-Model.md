@@ -1,5 +1,7 @@
 # Domain Model and Invariants
 
+> These entities describe the **KOMPOSE reference model**, not canonical operational Orgo Case/Task/Signal aggregates. See [[Tandem-Orgo-Boundary]].
+
 | Object | Identity and responsibility |
 |---|---|
 | `Capsule` | Versioned scenario referencing roles, missions, and Kristals |

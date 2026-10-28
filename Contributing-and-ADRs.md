@@ -1,6 +1,6 @@
 # Contributing, Versioning, and Architecture Decisions
 
-v0.2.0 is a reference repository designed to support future integrations. Its invariants must survive even if other services eventually absorb the functions.
+v0.2.0 is a reference repository for **local validation, preview and simulation**, designed to support future integrations. Under ADR 0008, **Orgo** owns all real Tandem Task/Case/Signal operations. Its invariants must survive even if other services eventually absorb the functions.
 
 ## Contribution process
 
@@ -22,7 +22,8 @@ Located in `docs/adr/`:
 | 0004 | Teacher-approved role assignment |
 | 0005 | Contextualized historical perspectives |
 | 0006 | Independent KOMPOSE; optional KOR integration |
-| 0007 | Pause/resume, phases, and dependencies |
+| 0007 | Pause/resume, phases, and dependencies in the local reference model |
+| **0008** | **Orgo is the only operational authority for real Tandem workflows; KOMPOSE validation and simulations do not alter Orgo state** |
 
 ## What each artifact is for
 

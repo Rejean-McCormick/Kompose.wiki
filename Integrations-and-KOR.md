@@ -1,36 +1,27 @@
-# Integrating KOMPOSE with KOR or Another Client
+# Integrations — KOR, Kontexte, Ekole, and Orgo
 
-KOMPOSE is an **independent product**. KOR may act as an **optional narrative client** that receives session events and renders roles, prompts, and Kristal readers. Neither product must adopt the other's UI.
+**KOMPOSE is independent of KOR** (ADR 0006). KOR can eventually present an authorized narrative interface; there is **no live KOR adapter** in this repository. Independence from KOR does **not** imply that KOMPOSE can operate real Tandem Tasks: **Orgo is the sole operational authority** (ADR 0008).
 
-## Information a client may receive
+## Implemented local integration examples
 
-- Current phase and permitted actions for **the specific participant**.
-- That participant's role and visible missions.
-- Narrative messages addressed to an authorized audience after relevant events.
-- A documentary answer after server-side access authorization.
+| Source / audience | Local operation | Not implemented |
+|---|---|---|
+| Kontexte `kontexte.mission/1` and role definitions | B6 synthetic scenario plan, role projection, fallback proposal, mock replay | Orgo Case/Task creation, learner identity, actual fragment delivery |
+| Ekole `ekole.tandem-teacher-preview/1.0` | Strict JSON structure and field whitelist | Authentication, verified WorldRelease, operational admission or competency |
+| KOR narrative client | `examples/integrations/kor.adapter.example.json` manifest | Runtime transport, student views, permission-filtered API |
 
-## Information a client must not receive
+## Future client-facing privacy boundaries
 
-- Students' individual grades or rankings.
-- Affinities, aversions, accommodations, or confidential teacher decisions.
-- Unnecessary real school identities.
-- Unpublished documents or content without granted access.
+Only audience-authorized missions, roles and scripted prompts should be sent by a real server. Never send pupil diagnostics, rankings, accommodations, affinities/aversions, hidden fragment bodies, or sensitive teacher decisions to narrative clients. UI hiding alone is not authorization.
 
-## Adapter contract
+## Required steps for any live integration
 
-`examples/integrations/kor.adapter.example.json` describes possible capabilities, using `contracts/schemas/integration-manifest.schema.json`. It is an **example**, not a functioning connection.
+1. Identify the authoritative owner of each operation and data field.
+2. Establish signed/authenticated teacher and institutional identity, tenant/World scoping and versioned contracts.
+3. Perform real Orgo permission checks and enforce recipient filtering before delivery.
+4. Test negative access, duplicate/replayed events, out-of-order transitions, offline recovery and rollback.
+5. Obtain educational and privacy approval before any child or real-world content appears.
 
-## Recommended integration steps
+**No HTTP calls or deployed adapters are included** in the current examples.
 
-1. Identify the client and its identity model without transferring unnecessary private data.
-2. Negotiate capabilities and allowed audiences.
-3. Map role, mission, phase, prompt, and Kristal contracts.
-4. Test access denial and student–teacher isolation.
-5. Implement resumability, idempotency, and version management.
-6. Run automated contract tests before any live rollout.
-
-### Concrete example
-
-Following `session.roles_publies`, a client may tell the relevant student **“Your role is available”**, then request that student's authorized missions. It must **not** receive any ranking that may have preceded the assignment.
-
-[[Home|← Home]] · [[API-and-Contracts|API →]]
+[[Home|← Home]] · [[Tandem-Orgo-Boundary|Operational authority]] · [[Architecture|Architecture →]]

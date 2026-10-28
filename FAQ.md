@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
-### Does KOMPOSE replace KOR?
+### Does KOMPOSE replace KOR or Orgo?
 
-No. KOMPOSE coordinates session logic and permissions; KOR can be an optional client interface.
+**Neither.** KOR is an optional presentation client (ADR 0006). **Orgo is the sole operational authority for real Tandem Case/Task workflows, transitions, dispatch, and permissions** (ADR 0008). KOMPOSE only validates, designs and simulates those workflows locally; it does not grant real access.
 
 ### Do students need USB drives?
 
@@ -31,6 +31,14 @@ No. Mediation, time limits, transfers, and fallback access must prevent deadlock
 ### Can teachers record affinities and aversions?
 
 A future teacher console may hold minimized, private, temporary collaboration signals solely to help maintain a safe learning environment. They are not social evaluations of students.
+
+### Does the local P1 preview verifier authorize a WorldRelease or real Task?
+
+**No.** The strict synthetic JSON verifier returns `runtime_admitted: false`, `permissions_verified: false`, and `world_release_verified: false`. The source fixture has 11 synthetic tasks; none is an Orgo operation. See [[Ekole-P1-Preview]].
+
+### Can B6 run an actual Kontexte bakery mission?
+
+**No.** It compiles a fictional, non-executable plan of three roles and three human-review steps, supports restricted projections and checks synthetic Orgo receipts. A replayed fixture proves no teacher identity, fragment delivery or task completion in Orgo. See [[Kontexte-B6-Preview]].
 
 ### Is it ready for use at school?
 

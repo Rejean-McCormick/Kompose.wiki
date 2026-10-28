@@ -1,52 +1,64 @@
-# Architecture — Ports, Adapters, and Boundaries
+# Architecture — Source of Truth and Operational Boundaries
 
-## Logical architecture
+## Implemented vs. proposed
+
+KOMPOSE is a standalone **design, validation, and simulation reference**. Its pure Python functions model educational session states and dependencies; **they do not manage real Tandem operations**. KOR remains an optional client application, and Orgo remains the sole operational authority. See source ADRs **0006** and **0008**.
 
 ```mermaid
-flowchart LR
-  subgraph Clients
-    E[Entry Door]
-    T[Teacher console]
-    K[KOR / another UI]
+flowchart TB
+  subgraph Source[Source definitions]
+    K[Kontexte mission and role definitions]
+    C[Versioned capsule examples / contracts]
   end
-  subgraph KO[KOMPOSE]
-    O[Orchestrator]
-    L[State machine]
-    M[Missions / phases / events]
-    R[Kristals / access]
+  subgraph Kompose[KOMPOSE — local only]
+    B[B6 compile_preview and role projections]
+    R[Pure rule and lifecycle simulations]
+    E[Ekole P1 JSON shape verifier]
   end
-  subgraph Ports[External services]
-    ID[School identity]
-    DI[Diagnostic]
-    AS[Allocation]
-    CO[Editorial content]
-    DB[(Storage / audit)]
+  subgraph Authority[External operational systems — NOT connected in this repo]
+    O[Orgo: real Cases, Tasks, transitions, dispatch, permissions]
+    W[Orgo_Worlds: tenant, World, release]
+    ED[Ekole: authorized educational projections]
+    I[School identity and content services]
+    U[KOR or other optional UI]
   end
-  E --> O
-  T --> O
-  O --> K
-  O --> L
-  O --> M
-  O --> R
-  ID --> O
-  DI --> O
-  AS --> O
-  CO --> R
-  O --> DB
+  K --> B
+  C --> R
+  B -. reviewed future handoff .-> O
+  ED -. synthetic fixture only .-> E
+  E -. no admission or rights proof .-> O
+  O --> W
+  O --> ED
+  O --> U
+  I -. proposed adapters .-> O
 ```
 
-The product boundary is explicit: **KOMPOSE is not KOR**. It orchestrates events without dictating their representation in an external interface. It likewise does not own school identity, validated assessments, or the editorial content system.
+**No arrow above labelled as a proposed or fixture-based connection is a deployed API integration.**
 
-## Proposed ports
+## Source modules
 
-`IdentityPort`, `DiagnosticPort`, `AllocationPort`, `ContentPort`, `PersistencePort`, `AuditPort`, and `PresentationPort`.
+| Local module | Implemented role | Explicit limit |
+|---|---|---|
+| `lifecycle.py`, `coordination.py`, `entry.py` | Pure demonstration transitions, prerequisites, join checks, dependencies and guardian-transfer proposals | No persistence, IAM, or Orgo operations |
+| `reader.py`, `events.py`, `validation.py` | Deterministic, synthetic document lookup, prompt selection, capsule checks | No real content approvals or audience service |
+| `kontexte_preview.py` | B6 non-executable preview, role projection and fallback proposal | Never assigns students, remaps course IDs or creates Cases/Tasks |
+| `mission_replay.py` | Ordered, idempotent **fictional** Orgo receipt replay | Fixture assertions are not signed teacher approval |
+| `tandem_handoff.py` | Strict Ekole P1 JSON file shape verifier | No permission, WorldRelease, identity, or operational admission check |
+| `cli.py` | Local access to the demonstrators | No server |
 
-## Migration principles
+## Proposed ports, not installed adapters
 
-Over time, other services may absorb orchestration functions, **provided that** public contracts, access controls, document versions, and educational invariants survive. Each migration must identify a data owner, include compatibility tests, and provide a rollback plan.
+The design discusses identity, diagnostics, role allocation, source content, persistence, audit, presentation, and events. The **OpenAPI `/v1` routes are specifications, not endpoints**. A future adapter must document who owns each operation and its authorization, tenancy, versioning, and rollback checks.
 
-## What works today
+## Authority matrix
 
-Local Python functions and schemas cover a reference Entry Door, state transitions, phases and dependencies, selection quotas, deterministic documentary lookup, prompt selection, and validation. This is not a complete deployment architecture.
+| Data/operation | Canonical authority | KOMPOSE role |
+|---|---|---|
+| Kontexte scenario definitions | Kontexte | Local validation and safe plan preview |
+| Real operational Case / Task / Signal | **Orgo** | No mutation |
+| Tenant, World, WorldRelease | Orgo_Worlds / authoritative services | Syntax only in P1 fixtures |
+| Teacher-facing learning projection | Ekole / authorized school services | Synthetic preview format check |
+| Narrative rendering | KOR or another authorized client | Optional example manifest only |
+| Editorially approved Kristals | Content/editorial authority | Local demo reader and contract rules |
 
-[[Home|← Home]] · [[Domain-Model|Domain model →]] · [[API-and-Contracts|Contracts →]]
+[[Home|← Home]] · [[Tandem-Orgo-Boundary|Boundary details]] · [[API-and-Contracts|Contracts →]]

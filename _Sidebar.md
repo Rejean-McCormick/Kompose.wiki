@@ -15,6 +15,12 @@
 - [[Missions-and-Events|Missions & Events]]
 - [[Teacher-Console|Teacher Console]]
 
+**Tandem / Current Integration**
+
+- [[Tandem-Orgo-Boundary|Orgo Authority]]
+- [[Kontexte-B6-Preview|Kontexte B6 (Preview)]]
+- [[Ekole-P1-Preview|Ekole P1 (Validator)]]
+
 **Architecture**
 
 - [[Architecture|Architecture]]

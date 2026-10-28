@@ -1,6 +1,6 @@
 # Operations, Recovery, and Incidents
 
-These are **target procedures** for a future production service. The local repository does not include monitoring, hosting, network logs, or a transactional database.
+These are **target procedures** for a future production service. In Tandem, the operational workflow and its audit/transaction guarantees must belong to **Orgo** (ADR 0008), not the KOMPOSE simulator. The local repository does not include monitoring, hosting, network logs, or a transactional database.
 
 ## Session incidents
 

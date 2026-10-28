@@ -1,48 +1,43 @@
-# KOMPOSE — Official Reference Wiki
+# KOMPOSE — Reference Wiki
 
-**KOMPOSE** is an independent orchestration engine for collaborative learning experiences. A class enters a **capsule**, explores available roles, completes a diagnostic assessment, receives a teacher-supervised role assignment, then progresses through missions, interactions, and documented **Kristals**. The teacher retains final authority.
+**KOMPOSE `0.2.0`: educational capsule preparation, validation, and local simulation.** It is **not a product ready** for use with real students. No hosted server, school identity system, classroom frontend, operational Orgo client, or real student permissions are implemented here.
 
-> **Project status — v0.2.0: technical reference and local simulation, not a product ready for use with real students.** No hosted web application, school single sign-on (SSO), or production database is included.
+> **Operational boundary (ADR 0008): Orgo is the sole authority for real Tandem Case/Task workflows, transitions, dispatch, permissions, and reconciliation.** KOMPOSE's historical session state machine and mission coordination are **pure local reference simulations**. Independence from KOR (ADR 0006) does not grant KOMPOSE authority parallel to Orgo.
 
-## Start here
+## Where to start
 
-| I want to… | Read |
+| Goal | Page |
 |---|---|
-| Understand the product | [[Overview|Vision and scope]] |
-| Run the local demonstration | [[Quick-Start|Quick start]] |
-| Follow a session from start to finish | [[Capsule-Journey|Capsule journey]] |
-| Understand the nine responsibilities | [[Modules|Modules and responsibilities]] |
-| Integrate another application, including KOR | [[Integrations-and-KOR|Integrations and KOR]] |
-| Review the security model | [[Security-Privacy-and-Fairness|Security and fairness]] |
-| See what remains to be built | [[Roadmap|Roadmap]] |
+| Understand product scope and what is actually implemented | [[Overview]] · [[Project-Status]] |
+| Run tests and the fictional CLI | [[Quick-Start]] · [[Testing-and-Validation]] |
+| Understand Orgo vs. KOMPOSE vs. Ekole vs. Kontexte | [[Tandem-Orgo-Boundary]] |
+| Try the B6 Kontexte bakery planning preview | [[Kontexte-B6-Preview]] |
+| Verify a synthetic Ekole P1 teacher preview | [[Ekole-P1-Preview]] |
+| Review architecture and proposed API definitions | [[Architecture]] · [[API-and-Contracts]] |
+| Review student protections and unfinished work | [[Security-Privacy-and-Fairness]] · [[Roadmap]] |
 
-## The architectural promise
-
-**KOMPOSE determines *when* a learning or narrative action should happen and *for whom*; client applications decide *how* to present it.** KOR is one possible client, not another name for KOMPOSE.
+## What the source demonstrates
 
 ```mermaid
 flowchart LR
-  A[Teacher] --> B[KOMPOSE]
-  C[Students / Entry Door] --> B
-  B --> D[Diagnostic and role assignment]
-  B --> E[Phases, missions, events]
-  B --> F[Kristals and access rights]
-  B --> G[KOR or another interface]
-  H[School services and content] --> B
+  K[Kontexte synthetic definitions] --> P[KOMPOSE preview and local validation]
+  P --> B[Non-executable scenario plan / mock replay]
+  E[Ekole synthetic teacher-preview JSON] --> V[KOMPOSE structure-only verification]
+  B -. proposed integration only .-> O[Orgo: sole operational authority]
+  V -. no permission or release proof .-> O
+  UI[KOR or other optional UI] -. future adapter .-> O
 ```
 
-## Non-negotiable rules
+KOMPOSE ships a deterministic Kristal reader, fictional Rivers capsule, local state and dependency examples, B6 plan compilation, and an Ekole P1 synthetic input gate. **No real Case/Task is created**, no real fragment is delivered, and no school identity or WorldRelease is verified.
 
-- A capsule access code **does not replace** school authentication.
-- Sensitive information (individual assessment results, relationships, accommodations) is **never disclosed** to other students or narrative clients.
-- The “top third” role-selection policy is **optional** and permissible only with demonstrably comparable assessments; no public ranking.
-- Safety and accessibility constraints take precedence over role preferences.
-- A Kristal is versioned knowledge; its **guardian is a separate, temporary responsibility**.
-- The documentary reader selects approved responses: **no generative AI**.
-- Teachers approve role publication and may intervene, pause, and resume.
+## Non-negotiable protections
 
-## Technical status
+- A capsule code is **not** school authentication; `--demo` is never authorization.
+- No student's grade, ranking, accommodation, private constraint, or secret fragment may leak into an audience-facing preview.
+- Role assignments and sensitive decisions require a teacher-controlled, actually authorized workflow before live use.
+- Kristals contain sourced, versioned, prewritten answers: **no generative AI**. All historical demo content is fictional.
+- A successful schema or unit test is **not evidence of real operational readiness**.
 
-The repository provides **OpenAPI/JSON Schema contracts**, a local Python reference rule engine, fictional example data, and tests (`src/kompose/`, `contracts/`, `examples/`, `tests/`). It does not provide an authentication server or a complete role-allocation solver. See [[Project-Status|Project status]] and [[Roadmap|Roadmap]].
+The normative material is in the source repository's `contracts/`, `docs/`, and tests; this English wiki is a separate optional checkout and is not evidence of published GitHub pages.
 
-**Explore:** [[Glossary]] · [[FAQ]] · [[Contributing-and-ADRs|Contributing and ADRs]]
+[[Overview|Overview]] · [[Project-Status|Implementation status]] · [[Tandem-Orgo-Boundary|Authority boundaries]] · [[FAQ]]

@@ -1,53 +1,52 @@
-# Quick Start — Local Demonstrator
+# Quick Start — Local Examples Only
 
-## Requirements
+**Requirements:** Python 3.10+, the KOMPOSE source checkout. There is no web server and no live Orgo integration in this package.
 
-Python **3.10+**, a terminal, and the KOMPOSE repository. Demonstration functions use Python's standard library. The repository does not install a web server.
+## Test and validate the reference capsule
 
 ```bash
-# From the repository root
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 PYTHONPATH=src python3 -m kompose.cli validate examples/capsule-rivieres
 PYTHONPATH=src python3 -m kompose.cli demo-flow examples/capsule-rivieres
-```
-
-To install the `kompose` CLI and optional schema-validation dependencies:
-
-```bash
-python3 -m pip install -e '.[dev]'
-kompose validate examples/capsule-rivieres
-```
-
-## Try individual functions
-
-```bash
-# Top third: 20 students -> 7 turns
 PYTHONPATH=src python3 -m kompose.cli quota 20
+```
 
-# Missions available at the beginning
-PYTHONPATH=src python3 -m kompose.cli ready-missions examples/capsule-rivieres/missions.json
+Windows PowerShell: run `$env:PYTHONPATH='src'` first; then replace `PYTHONPATH=src python3 -m` with `py -m`.
 
-# Read a fictional, prewritten Kristal response
+Optional development install: `python3 -m pip install -e '.[dev]'`; the `kompose` CLI then becomes available as a console command.
+
+## Read a fictional Kristal answer
+
+```bash
 PYTHONPATH=src python3 -m kompose.cli read \
   examples/capsule-rivieres/kristals.json KR-ARCHIVES TERRITOIRE OCCUPANTS --demo
-
-# Simulate a prompt triggered by a fictional event
-PYTHONPATH=src python3 -m kompose.cli trigger \
-  examples/capsule-rivieres/prompts.json kristal.acces_accorde \
-  --audience demandeur --demo
 ```
 
-The `--demo` flag signals **fictional** content; it never provides real authorization. A production Kristal reader requires server-side access checks that the CLI does not implement.
+`--demo` permits explicitly **fictional** content. It never authorizes a real child or certifies a historical source.
 
-## Expected results
+## B6 bakery scenario preview (no Orgo calls)
 
-- Validation confirms consistency in the fictional example capsule.
-- `demo-flow` prints a JSON report of a simulated session.
-- `quota 20` prints `7`.
-- The reader returns a predefined response rather than inventing new text.
+```bash
+PYTHONPATH=src python3 -m kompose.cli preview-kontexte \
+  examples/kontexte-boulangerie/data/missions/boulangerie.json \
+  examples/kontexte-boulangerie/data/roles
+```
 
-## Troubleshooting
+The output is a **non-executable** plan. Optional role/fallback/mock-replay flags and their restrictions are explained in [[Kontexte-B6-Preview]].
 
-If Python cannot find the module, check the working directory and `PYTHONPATH=src`, or install the package. If the reader refuses content without `--demo`, that is expected: the example content is **not approved as real historical knowledge**.
+## P1 synthetic teacher-preview check (no authorization proof)
 
-[[Home|← Home]] · [[Rivers-Demo-Capsule|Example walkthrough →]] · [[Testing-and-Validation|Tests →]]
+```bash
+PYTHONPATH=src python3 -m kompose.cli verify-ekole-preview \
+  examples/integrations/ekole-fete-sorciere.synthetic.json
+```
+
+The accepted fixture returns `runtime_admitted: false`, `permissions_verified: false`, and `world_release_verified: false`; see [[Ekole-P1-Preview]].
+
+## Troubleshooting and limits
+
+- Run commands from the source root, where `examples/` is present. Install the package or set `PYTHONPATH=src` if imports fail.
+- A wiki checkout is optional and separate (`../Kompose.wiki/`). Missing wiki tests are **skipped**, not passed.
+- All demonstration data are fictional. Passing local tests does not prove school SSO, permission enforcement, real event delivery, or release validation.
+
+[[Home|← Home]] · [[Testing-and-Validation|Testing]] · [[Tandem-Orgo-Boundary|Authority →]]

@@ -1,44 +1,29 @@
-# Roadmap — From Reference to Product
+# Roadmap — Gaps, Not Product Promises
 
-This roadmap is **illustrative** and carries no promised timeline. Milestones should be reordered based on partner institutions' requirements.
+The following is a **proposed roadmap**, not a committed schedule. The current source package is `0.2.0` and remains a local technical reference.
 
-## P0 — Consolidate contracts
+## Already available for local experimentation
 
-- Stabilize schemas and session rules.
-- Define actors, permissions, and event invariants.
-- Agree on acceptance criteria with teachers and editorial reviewers.
-- Resolve repository licensing and governance.
+- Reference contracts and fictional Rivers capsule.
+- Pure session-state, role quota, document-reading, prompt and dependency examples.
+- Kontexte B6 **synthetic plan compiler**, including restricted projections, absence *proposal* and mock-receipt replay.
+- Ekole P1 **strict local synthetic teacher-preview verifier**.
+- Tests for local rule behavior, safety rejections and optional wiki structure.
 
-## P1 — Security foundations
+## Next: agree on operational contracts and owners
 
-- Real school identities, roles, and server-side authorization.
-- Transactional storage, concurrency control, events, and audit.
-- Retention/deletion, consent requirements, incident processes.
-- Cross-access tests, recovery, institution isolation.
+- Formalize the adopted Orgo ownership decision (ADR 0008) across every integration interface.
+- Reconcile Kontexte curriculum references and obtain human pedagogical approval: `qc-pri-ma-006` in the bakery fixture must not be silently mapped to `qc-pri-ma-008`.
+- Agree on Orgo Case/Task/Signal and WorldRelease verification contracts, acceptance tests, access model and rollback process **before** implementing a real adapter.
 
-## P2 — Usable interfaces
+## Before any real classroom use
 
-- Entry Door for Chromebooks and tablets.
-- Teacher console for preparation, casting, and session control.
-- Accessible Kristal reader showing sources and limitations.
-- Mission rendering through client applications.
+- School SSO, real teacher authorization, tenant/World permissions and release verification.
+- Transactional workflow in **Orgo** with retries, idempotence, durability and audit.
+- Accessible student and teacher interfaces (Ekole/KOR or other approved clients), secure data retention/deletion, and validated educational content.
+- Pedagogically defensible diagnostic, role allocation, fairness, teacher review and school approval.
+- Operational, security, privacy and accessibility tests with accountable institutions.
 
-## P3 — Production-grade diagnostic and casting
+**Not production-ready:** documentation does not replace actual implementation, formal security testing or signed release authorization. See [[Project-Status]] and [[Tandem-Orgo-Boundary]].
 
-- Design and pedagogically validate adaptive assessment.
-- Establish score comparability and alternative non-ranking paths.
-- Implement a constraint-based global solver with explanations and human approval.
-- Test fairness, conflicts, and accommodations.
-
-## P4 — Controlled educational pilot
-
-- **Genuinely sourced**, reviewed, and authorized historical capsules.
-- Accessibility and usability testing with authorized staff.
-- Rehearse network outages, absences, content errors, and permission failures.
-- Evaluate learning without unjustified profiling.
-
-## Minimum definition of “classroom-ready”
-
-Institution-approved security; validated content; functioning identity and permissions; accessibility tests; trained teacher; fallback pathways; defensible diagnostics and casting rules; backup/deletion; incident procedures. **v0.2.0 does not meet this bar.**
-
-[[Home|← Home]] · [[Project-Status|What's available →]]
+[[Home|← Home]] · [[Open-Decisions|Open decisions]]

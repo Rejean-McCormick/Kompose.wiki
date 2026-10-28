@@ -1,6 +1,6 @@
 # Teacher Console and Supervision
 
-The console is a **target interface**, not a working frontend in v0.2.0. It is designed to configure and protect sessions through their complete lifecycle.
+The console is a **target interface**, not a working frontend in v0.2.0. In any real Tandem flow, its operational commands must go through **Orgo**, not a parallel KOMPOSE task engine (ADR 0008). It is designed to configure and protect sessions through their complete lifecycle.
 
 ## Recommended views
 
