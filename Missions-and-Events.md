@@ -22,4 +22,4 @@ KOMPOSE models session states and mission dependencies using **pure local Python
 
 A real solution needs Orgo-authenticated tenant/World scope, transactional state and outbox, idempotent delivery, version consistency, verified review and audience access, recovery, and audit. None are delivered by the local KOMPOSE engine. Do not use the session simulator as a parallel scheduler.
 
-[[Home|← Home]] · [[Tandem-Orgo-Boundary|Orgo authority]] · [[API-and-Contracts|Contracts →]]
+[← Home](Home) · [Orgo authority](Tandem-Orgo-Boundary) · [Contracts →](API-and-Contracts)

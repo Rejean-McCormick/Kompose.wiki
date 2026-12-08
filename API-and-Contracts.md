@@ -1,5 +1,28 @@
 # Contracts and Illustrative API — Not Hosted
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Illustrative OpenAPI, not a hosted service. Preview and mock replay do not grant operational authority.
+
+**Snapshot references:** `contracts/openapi.yaml`, `contracts/schemas/kontexte-preview.schema.json`, `contracts/schemas/orgo-mock-replay.schema.json`, `contracts/schemas/access-grant.schema.json`.
+
+
+## P1 validation command and trust boundary
+
+From the repository root, with Python available, run in PowerShell:
+
+```powershell
+$env:PYTHONPATH='src'
+python -m kompose.cli verify-ekole-preview examples/integrations/ekole-fete-sorciere.synthetic.json
+```
+
+The reader rejects duplicate JSON keys, symlinks, input over 128 KiB and undeclared fields. The 11 steps and normalized UUIDs in the sample do not establish actual Orgo tasks or their permissions. `lifecycle.py` and `coordination.py` remain pure simulation models. A future operational transition requires an independently authenticated Orgo decision.
+
+**Snapshot references:** `docs/TANDEM_P1_ORGO_EKOLE_ALIGNMENT.md`, `src/kompose/cli.py`, `src/kompose/lifecycle.py`, `src/kompose/coordination.py`.
+
+
+> **December 7, 2026 update:** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary). Dated evidence below retains its original scope.
+
 The source repository includes `contracts/openapi.yaml`, versioned JSON Schemas and the event catalog. These describe **proposed** operations; the `.invalid` example server address is intentionally non-functional. **No network service is implemented** by KOMPOSE.
 
 ## Proposed session API (not operational Tandem routes)
@@ -32,4 +55,4 @@ These are **not Orgo Case/Task/Signal endpoints**, nor do they grant KOMPOSE aut
 
 **Primary references:** `contracts/openapi.yaml`, `contracts/events.md`, `docs/adr/0008-tandem-orgo-operational-authority.md`, `docs/TANDEM_P1_ORGO_EKOLE_ALIGNMENT.md`, and source tests.
 
-[[Home|← Home]] · [[Ekole-P1-Preview|P1 strict verifier]] · [[Architecture|Architecture →]]
+[← Home](Home) · [P1 strict verifier](Ekole-P1-Preview) · [Architecture →](Architecture)

@@ -1,5 +1,7 @@
 # Integrations — KOR, Kontexte, Ekole, and Orgo
 
+> **December 7, 2026 update:** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary). Dated evidence below retains its original scope.
+
 **KOMPOSE is independent of KOR** (ADR 0006). KOR can eventually present an authorized narrative interface; there is **no live KOR adapter** in this repository. Independence from KOR does **not** imply that KOMPOSE can operate real Tandem Tasks: **Orgo is the sole operational authority** (ADR 0008).
 
 ## Implemented local integration examples
@@ -24,4 +26,4 @@ Only audience-authorized missions, roles and scripted prompts should be sent by 
 
 **No HTTP calls or deployed adapters are included** in the current examples.
 
-[[Home|← Home]] · [[Tandem-Orgo-Boundary|Operational authority]] · [[Architecture|Architecture →]]
+[← Home](Home) · [Operational authority](Tandem-Orgo-Boundary) · [Architecture →](Architecture)

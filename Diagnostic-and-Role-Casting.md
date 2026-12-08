@@ -34,4 +34,4 @@ Teacher-guided assignments, rotating choices, supervised lotteries, and other ac
 
 **Available code:** `src/kompose/allocation_policy.py` calculates selection quotas and simple reference rules. `examples/capsule-rivieres/allocation.preview.example.json` is a **fictional preview**, not an actual test result.
 
-[[Home|← Home]] · [[Teacher-Console|Supervision →]]
+[← Home](Home) · [Supervision →](Teacher-Console)

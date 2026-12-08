@@ -14,4 +14,4 @@
 
 The original module vocabulary is a **functional model**. It does not imply nine microservices, operational IAM, or a second production workflow engine. The current B6 and P1 validators are described in [[Kontexte-B6-Preview]] and [[Ekole-P1-Preview]].
 
-[[Home|← Home]] · [[Architecture|Architecture →]]
+[← Home](Home) · [Architecture →](Architecture)

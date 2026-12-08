@@ -27,4 +27,4 @@ A separate authorized project must supply authenticated tenant/World boundaries,
 
 **Repository references:** `docs/adr/0008-tandem-orgo-operational-authority.md`, `docs/TANDEM_P1_ORGO_EKOLE_ALIGNMENT.md`, `docs/b6/ARCHITECTURE.md`, and `docs/CURRENT_IMPLEMENTATION_AND_BOUNDARIES.md`.
 
-[[Home|← Home]] · [[Kontexte-B6-Preview|B6 preview]] · [[Ekole-P1-Preview|Ekole preview]]
+[← Home](Home) · [B6 preview](Kontexte-B6-Preview) · [Ekole preview](Ekole-P1-Preview)

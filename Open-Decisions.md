@@ -19,4 +19,4 @@ These are **choices still requiring validation**, not settled production decisio
 
 For each decision, record learning purpose, chosen solution, rejected alternatives, risks to minors, technical dependencies, consequences for knowledge access, tests, and migration plan. Create an ADR for choices affecting more than one capsule.
 
-[[Home|← Home]] · [[Roadmap|Next steps →]]
+[← Home](Home) · [Next steps →](Roadmap)

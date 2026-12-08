@@ -1,5 +1,7 @@
 # Project Status — Source Snapshot Review (2026-10-27)
 
+> **December 7, 2026 update:** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary). Dated evidence below retains its original scope.
+
 **Package version: `0.2.0`.** This is a documentation review of the supplied source snapshot, **not** a newly published release or confirmation that external services are deployed.
 
 | Capability | Confirmed in source | NOT established |
@@ -25,4 +27,4 @@ The supplied source tests cover reference rules, B6 mock replay, P1 JSON validat
 
 Live authoritative Orgo integration, real tenant/World and permission checks, school SSO, secure data storage, verified educational material, global assignment solver, adaptive assessment validation, accessible teacher and student interfaces, audited delivery, and institutional approval.
 
-[[Home|← Home]] · [[Tandem-Orgo-Boundary|Who owns execution?]] · [[Roadmap|Roadmap →]]
+[← Home](Home) · [Who owns execution?](Tandem-Orgo-Boundary) · [Roadmap →](Roadmap)

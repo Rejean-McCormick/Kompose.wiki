@@ -28,4 +28,4 @@ The Entry Door is the **welcome and admission flow** before diagnostic assessmen
 
 **Still needed:** school SSO, abuse prevention and true concurrent enrollment, secret expiration, institution-scoped authorization, protected audit logs, and accessible responsive UI.
 
-[[Home|← Home]] · [[Diagnostic-and-Role-Casting|After admission →]]
+[← Home](Home) · [After admission →](Diagnostic-and-Role-Casting)

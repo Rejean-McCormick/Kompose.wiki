@@ -29,4 +29,4 @@ An affinity must not automatically force students together. An aversion is a **t
 
 Reference commands use an **expected session version**; future services must verify actor identity, school scope, and authorization. The proposed API includes `/teacher/sessions/{sessionId}/commands`, but no server exists yet.
 
-[[Home|← Home]] · [[Security-Privacy-and-Fairness|Security →]]
+[← Home](Home) · [Security →](Security-Privacy-and-Fairness)

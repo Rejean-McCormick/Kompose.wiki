@@ -1,5 +1,9 @@
 # Testing — What Has Actually Been Checked
 
+## Snapshot rerun — 2026-12-08
+
+`PYTHONPATH=src python -m pytest -q tests`: 76 passed, 5 skipped, 160 subtests passed. The unscoped collection was blocked by duplicate installer payload test modules. An independent synthetic handoff using the installed validators passed seven guarded mission designs; forged completion, child field, wrong role/scope and reordered tasks were rejected. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary).
+
 The `0.2.0` source includes Python unit tests for local demonstration rules and additional B6/P1 safety gates. **Passing local tests does not make KOMPOSE production-ready or authorize real Orgo operations.**
 
 ## Reproduce the checks
@@ -30,4 +34,4 @@ Set `$env:PYTHONPATH='src'` first for PowerShell and invoke `py -m ...`. Optiona
 - A fixture's `teacher_authorized` or `authority: orgo` field is **not independent evidence**.
 - If the wiki checkout is absent, wiki tests are **skipped**; do not count skipped checks as passing checks.
 
-[[Home|← Home]] · [[Project-Status|Status]] · [[Ekole-P1-Preview|P1 security gate →]]
+[← Home](Home) · [Status](Project-Status) · [P1 security gate →](Ekole-P1-Preview)

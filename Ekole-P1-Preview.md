@@ -1,5 +1,9 @@
 # Ekole Tandem P1 — Synthetic Teacher Preview Gate
 
+## Initial-design fidelity versus display validation
+
+The P1 display format recognizes `ready`, `waiting`, `in_progress`, `done` and `blocked`. For a new design, Kompose V3 verifies exact initial order, dependency-derived `ready`/`waiting` and empty fragments; Akor delegates to that check. A structurally valid `done` is not an authorized initial state. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary).
+
 KOMPOSE provides a **local, read-only JSON verifier**, not an Ekole server, Orgo client, permission check, or classroom workflow. The accepted format is exactly `ekole.tandem-teacher-preview/1.0` with `mode: synthetic` and `authority: orgo`.
 
 ## Verify the included fixture
@@ -39,4 +43,4 @@ No school identity, logged-in teacher, real tenant membership, permission, signe
 
 **Sources:** `src/kompose/tandem_handoff.py`, `tests/test_tandem_ekole_handoff.py`, `docs/TANDEM_P1_ORGO_EKOLE_ALIGNMENT.md`, ADR 0008.
 
-[[Home|← Home]] · [[Tandem-Orgo-Boundary|Operational authority]] · [[Project-Status|Status →]]
+[← Home](Home) · [Operational authority](Tandem-Orgo-Boundary) · [Status →](Project-Status)

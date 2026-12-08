@@ -48,4 +48,4 @@ A future teacher console may hold minimized, private, temporary collaboration si
 
 No. All example documents are explicitly **fictional** and must never be represented as authentic archives.
 
-[[Home|← Home]] · [[Glossary|Glossary →]]
+[← Home](Home) · [Glossary →](Glossary)

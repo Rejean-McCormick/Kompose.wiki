@@ -24,4 +24,4 @@
 | **ADR** | Architecture Decision Record: a reasoned design choice |
 | **CLI** | Local command-line demonstration, not a deployed web API |
 
-[[Home|← Home]] · [[FAQ|Frequently asked questions →]]
+[← Home](Home) · [Frequently asked questions →](FAQ)

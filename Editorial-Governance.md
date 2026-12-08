@@ -23,4 +23,4 @@ Archives, testimony, and knowledge from **named nations** must not be flattened 
 
 Both example Kristals in `examples/capsule-rivieres/kristals.json` are labeled **`demo`**. The local reader only serves them under an explicit demo flag, never as approved historical material.
 
-[[Home|← Home]] · [[Kristals|Kristals →]]
+[← Home](Home) · [Kristals →](Kristals)

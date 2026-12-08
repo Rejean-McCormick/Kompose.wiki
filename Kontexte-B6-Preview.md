@@ -34,4 +34,4 @@ The replay source must be `orgo_mock_fixture` with `synthetic: true`. Its sequen
 
 **Sources:** `src/kompose/kontexte_preview.py`, `src/kompose/mission_replay.py`, `tests/test_kontexte_preview_b6.py`, `docs/b6/ARCHITECTURE.md`.
 
-[[Home|← Home]] · [[Tandem-Orgo-Boundary|Who owns runtime?]] · [[Ekole-P1-Preview|P1 verifier →]]
+[← Home](Home) · [Who owns runtime?](Tandem-Orgo-Boundary) · [P1 verifier →](Ekole-P1-Preview)

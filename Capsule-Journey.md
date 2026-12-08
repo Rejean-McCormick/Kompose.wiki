@@ -43,4 +43,4 @@ The diagram simplifies recovery: the controller preserves the **previous state**
 - Absent guardian: supervised transfer or an alternative access route.
 - Blocked mission: inspect prerequisites and provide pedagogically appropriate alternatives.
 
-[[Home|← Home]] · [[Missions-and-Events|Orchestration →]]
+[← Home](Home) · [Orchestration →](Missions-and-Events)

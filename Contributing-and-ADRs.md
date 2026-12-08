@@ -8,7 +8,7 @@ v0.2.0 is a reference repository for **local validation, preview and simulation*
 2. Identify affected domain aggregates, ports, and contracts.
 3. Add/update tests, schemas, and examples **without real children's data**.
 4. Propose an **ADR** for new structural decisions.
-5. Run [[Testing-and-Validation|validation]] and clearly identify unimplemented behavior.
+5. Run [validation](Testing-and-Validation) and clearly identify unimplemented behavior.
 
 ## Architecture Decision Records
 
@@ -36,4 +36,4 @@ Located in `docs/adr/`:
 
 The repository includes `LICENSE-TO-DECIDE.md`: **no redistribution license has been selected yet**. Do not assume it is open source or can be freely republished.
 
-[[Home|← Home]] · [[Open-Decisions|Open decisions →]]
+[← Home](Home) · [Open decisions →](Open-Decisions)

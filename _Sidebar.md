@@ -2,40 +2,49 @@
 
 - [[Home|Home]]
 - [[Overview|Overview]]
-- [[Quick-Start|Quick Start]]
-- [[Project-Status|Project Status]]
+- [Quick Start](Quick-Start)
+- [Project Status](Project-Status)
 
 **Experience**
 
-- [[Modules|Nine Modules]]
-- [[Capsule-Journey|Capsule Journey]]
-- [[Entry-Door|Entry Door]]
-- [[Diagnostic-and-Role-Casting|Diagnostic & Role Casting]]
+- [Nine Modules](Modules)
+- [Capsule Journey](Capsule-Journey)
+- [Entry Door](Entry-Door)
+- [Diagnostic & Role Casting](Diagnostic-and-Role-Casting)
 - [[Kristals|Kristals]]
-- [[Missions-and-Events|Missions & Events]]
-- [[Teacher-Console|Teacher Console]]
+- [Missions & Events](Missions-and-Events)
+- [Teacher Console](Teacher-Console)
 
 **Tandem / Current Integration**
 
-- [[Tandem-Orgo-Boundary|Orgo Authority]]
-- [[Kontexte-B6-Preview|Kontexte B6 (Preview)]]
-- [[Ekole-P1-Preview|Ekole P1 (Validator)]]
+- [Orgo Authority](Tandem-Orgo-Boundary)
+- [Kontexte B6 (Preview)](Kontexte-B6-Preview)
+- [Ekole P1 (Validator)](Ekole-P1-Preview)
 
 **Architecture**
 
 - [[Architecture|Architecture]]
-- [[Domain-Model|Domain Model]]
-- [[API-and-Contracts|API & Contracts]]
-- [[Integrations-and-KOR|Integrations & KOR]]
-- [[Rivers-Demo-Capsule|Demo Capsule]]
+- [Domain Model](Domain-Model)
+- [API & Contracts](API-and-Contracts)
+- [Integrations & KOR](Integrations-and-KOR)
+- [Demo Capsule](Rivers-Demo-Capsule)
 
 **Quality & Decisions**
 
-- [[Security-Privacy-and-Fairness|Security & Fairness]]
-- [[Editorial-Governance|Editorial Governance]]
-- [[Testing-and-Validation|Tests & Validation]]
-- [[Operations-and-Incidents|Operations & Incidents]]
-- [[Contributing-and-ADRs|Contributing & ADRs]]
-- [[Open-Decisions|Open Decisions]]
+- [Security & Fairness](Security-Privacy-and-Fairness)
+- [Editorial Governance](Editorial-Governance)
+- [Tests & Validation](Testing-and-Validation)
+- [Operations & Incidents](Operations-and-Incidents)
+- [Contributing & ADRs](Contributing-and-ADRs)
+- [Open Decisions](Open-Decisions)
 - [[Roadmap|Roadmap]]
 - [[FAQ]] · [[Glossary]]
+
+**December 2026 updates**
+
+- [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)
+
+- [Page index](Page-Index)

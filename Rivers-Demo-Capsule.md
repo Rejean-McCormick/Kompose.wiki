@@ -42,4 +42,4 @@ PYTHONPATH=src python3 -m kompose.cli quota 20
 
 Example data illustrate mechanics; they **do not** validate the adaptive algorithm, assignment fairness, or historical conclusions.
 
-[[Home|← Home]] · [[Quick-Start|Get started →]]
+[← Home](Home) · [Get started →](Quick-Start)

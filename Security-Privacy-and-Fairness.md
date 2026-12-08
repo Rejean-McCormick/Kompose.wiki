@@ -31,4 +31,4 @@ Permission to read is separate from the document itself and its guardianship. Gr
 
 School SSO, TLS, protected storage, school/session isolation, backups, incident response, deletion procedures, impact assessments, and authorization/accessibility testing. **The local Python engine delivers none of these production protections.**
 
-[[Home|← Home]] · [[Operations-and-Incidents|Incidents →]] · [[Editorial-Governance|Content →]]
+[← Home](Home) · [Incidents →](Operations-and-Incidents) · [Content →](Editorial-Governance)

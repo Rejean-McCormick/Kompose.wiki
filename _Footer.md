@@ -1,1 +1,1 @@
-**KOMPOSE** — v0.2.0 source reference · Local simulation only; Orgo owns real Tandem tasks · Not approved for classroom deployment · [[Home|Home]] · [[Tandem-Orgo-Boundary|Operational authority]] · [[Roadmap|Roadmap]]
+**KOMPOSE** — v0.2.0 source reference · Local simulation only; Orgo owns real Tandem tasks · Not approved for classroom deployment · [[Home|Home]] · [Operational authority](Tandem-Orgo-Boundary) · [[Roadmap|Roadmap]]

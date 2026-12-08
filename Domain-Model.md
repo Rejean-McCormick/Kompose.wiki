@@ -34,4 +34,4 @@
 
 Authoritative structural definitions live in `contracts/schemas/` (JSON Schema 2020-12), with semantic checks in `src/kompose/validation.py`. Schema validity alone cannot guarantee all business invariants.
 
-[[Home|← Home]] · [[Architecture|Architecture →]]
+[← Home](Home) · [Architecture →](Architecture)

@@ -49,4 +49,4 @@ The accepted fixture returns `runtime_admitted: false`, `permissions_verified: f
 - A wiki checkout is optional and separate (`../Kompose.wiki/`). Missing wiki tests are **skipped**, not passed.
 - All demonstration data are fictional. Passing local tests does not prove school SSO, permission enforcement, real event delivery, or release validation.
 
-[[Home|← Home]] · [[Testing-and-Validation|Testing]] · [[Tandem-Orgo-Boundary|Authority →]]
+[← Home](Home) · [Testing](Testing-and-Validation) · [Authority →](Tandem-Orgo-Boundary)

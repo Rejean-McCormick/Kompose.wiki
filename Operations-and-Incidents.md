@@ -27,4 +27,4 @@ Do not place real names, rankings, aversions, private content, or raw diagnostic
 
 Define security ownership, support, restoration, incident notifications, content review, staff roles, retention periods, and session-shutdown procedures.
 
-[[Home|← Home]] · [[Security-Privacy-and-Fairness|Student protection →]]
+[← Home](Home) · [Student protection →](Security-Privacy-and-Fairness)

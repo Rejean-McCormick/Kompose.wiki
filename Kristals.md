@@ -49,4 +49,4 @@ Perspectives are attributed to **specific authors, organizations, and named Indi
 
 Draft → review → approved publication → possible retirement. Any correction produces a **new version**; sessions pin accessible versions. The example capsule's Kristals have `status: demo` and are not verified historical sources.
 
-[[Home|← Home]] · [[Editorial-Governance|Editorial policy →]] · [[Rivers-Demo-Capsule|Example →]]
+[← Home](Home) · [Editorial policy →](Editorial-Governance) · [Example →](Rivers-Demo-Capsule)

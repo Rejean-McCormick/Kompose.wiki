@@ -27,4 +27,4 @@ Entry Door, diagnostic design, casting proposals, local coordination models, Kri
 
 No school identity service, authenticated teacher console, server, transactional persistence, real operational workflow client, verified WorldRelease, globally optimized roles, compliant educational content, or deployable hosting. Consult [[Project-Status]] and [[Tandem-Orgo-Boundary]] before interpreting older design descriptions.
 
-[[Home|← Home]] · [[Architecture|Architecture →]]
+[← Home](Home) · [Architecture →](Architecture)

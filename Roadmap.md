@@ -26,4 +26,4 @@ The following is a **proposed roadmap**, not a committed schedule. The current s
 
 **Not production-ready:** documentation does not replace actual implementation, formal security testing or signed release authorization. See [[Project-Status]] and [[Tandem-Orgo-Boundary]].
 
-[[Home|← Home]] · [[Open-Decisions|Open decisions]]
+[← Home](Home) · [Open decisions](Open-Decisions)

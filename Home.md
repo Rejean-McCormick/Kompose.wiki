@@ -1,5 +1,10 @@
 # KOMPOSE — Reference Wiki
 
+> **December 7, 2026 snapshot update.** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions.
+
+- [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 **KOMPOSE `0.2.0`: educational capsule preparation, validation, and local simulation.** It is **not a product ready** for use with real students. No hosted server, school identity system, classroom frontend, operational Orgo client, or real student permissions are implemented here.
 
 > **Operational boundary (ADR 0008): Orgo is the sole authority for real Tandem Case/Task workflows, transitions, dispatch, permissions, and reconciliation.** KOMPOSE's historical session state machine and mission coordination are **pure local reference simulations**. Independence from KOR (ADR 0006) does not grant KOMPOSE authority parallel to Orgo.
@@ -40,4 +45,4 @@ KOMPOSE ships a deterministic Kristal reader, fictional Rivers capsule, local st
 
 The normative material is in the source repository's `contracts/`, `docs/`, and tests; this English wiki is a separate optional checkout and is not evidence of published GitHub pages.
 
-[[Overview|Overview]] · [[Project-Status|Implementation status]] · [[Tandem-Orgo-Boundary|Authority boundaries]] · [[FAQ]]
+[[Overview|Overview]] · [Implementation status](Project-Status) · [Authority boundaries](Tandem-Orgo-Boundary) · [[FAQ]]
