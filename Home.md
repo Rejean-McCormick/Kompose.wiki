@@ -1,5 +1,11 @@
 # KOMPOSE — Reference Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The source compiles a confidential teacher review plan and suggestions from versioned owner scenario definitions.
+>
+> **Version/scope: ** 0.2.0 (reference implementation). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions.
 
 - [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary)

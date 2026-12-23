@@ -1,5 +1,9 @@
 # Project Status — Source Snapshot Review (2026-10-27)
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The resource-candidate helper is teacher-only; suggestions must not copy private fragments or grant contact. Akor reviews the composition, while Orgo alone owns operational task transitions and permissions. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** Kompose validates synthetic Tandem previews and models pure simulations; Orgo alone owns operational school workflow transitions. See [Tandem P1 Validation Boundary](Tandem-P1-Validation-Boundary). Dated evidence below retains its original scope.
 
 **Package version: `0.2.0`.** This is a documentation review of the supplied source snapshot, **not** a newly published release or confirmation that external services are deployed.

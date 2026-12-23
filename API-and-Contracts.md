@@ -1,5 +1,9 @@
 # Contracts and Illustrative API — Not Hosted
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** compile_education_plan checks the kontexte.elastic-catalog/1 source version before composing koa.education-plan/1. It rejects activities outside the mission, invalid offer dependencies, duplicate offers and cross-role offer prerequisites. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Snapshot contract reference
 
 [Contract shapes in the snapshot](Snapshot-Contract-Reference). Illustrative OpenAPI, not a hosted service. Preview and mock replay do not grant operational authority.

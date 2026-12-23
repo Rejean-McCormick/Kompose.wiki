@@ -1,5 +1,9 @@
 # Teacher Console and Supervision
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Steps require human review. The full plan contains role-scoped fragments and is confidential teacher input; it is not the public preview. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 The console is a **target interface**, not a working frontend in v0.2.0. In any real Tandem flow, its operational commands must go through **Orgo**, not a parallel KOMPOSE task engine (ADR 0008). It is designed to configure and protect sessions through their complete lifecycle.
 
 ## Recommended views
